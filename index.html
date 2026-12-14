@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Glory Sneakers | Sneaker Store</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="app">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div class="brand">
+                <span class="crown">♛</span>
+
+                <h1>
+                    Glory Sneakers<span>↗</span>
+                </h1>
+            </div>
+
+            <div class="cart-icon">
+                🛒
+
+                <span id="cartCount">0</span>
+            </div>
+
+        </header>
+
+
+        <!-- PRODUCT SECTION -->
+        <section class="product">
+
+            <div class="eyebrow">
+                THE DROP / 001
+            </div>
+
+
+            <!-- SHOE DISPLAY -->
+            <div class="shoe-stage">
+
+                <div class="glow"></div>
+
+                <img
+                    src="sneaker-icon.png"
+                    class="shoe custom-shoe"
+                    alt="Walk by Faith custom sneaker"
+                >
+
+                <span class="limited">
+                    LIMITED EDITION
+                </span>
+
+            </div>
+
+
+            <!-- PRODUCT INFORMATION -->
+            <div class="product-info">
+
+                <div class="product-details">
+
+                    <p class="category">
+                        RETRO COLLECTION
+                    </p>
+
+                    <h2>
+                        Air Jordan 1 Retro
+                    </h2>
+
+                    <p class="subtitle">
+                        Red / White / Black
+                    </p>
+
+                </div>
+
+                <div class="price" id="displayPrice">
+                    $154
+                </div>
+
+            </div>
+
+
+            <!-- QUANTITY -->
+            <div class="quantity-row">
+
+                <label for="quantity">
+                    Quantity
+                </label>
+
+                <div class="quantity-controls">
+
+                    <button
+                        id="decreaseBtn"
+                        type="button"
+                        aria-label="Decrease quantity"
+                    >
+                        −
+                    </button>
+
+                    <span id="quantity" aria-live="polite">
+                        2
+                    </span>
+
+                    <button
+                        id="increaseBtn"
+                        type="button"
+                        aria-label="Increase quantity"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ADD TO CART -->
+            <button
+                id="addBtn"
+                class="add-button"
+                type="button"
+            >
+
+                <span>🛒</span>
+
+                Add to Cart
+
+            </button>
+
+        </section>
+
+
+        <!-- ORDER SUMMARY -->
+        <section class="summary">
+
+            <h3>
+                Order Summary
+            </h3>
+
+
+            <div class="summary-line">
+
+                <span>
+                    Price per sneaker
+                </span>
+
+                <strong id="summaryPrice">
+                    $154
+                </strong>
+
+            </div>
+
+
+            <div class="summary-line">
+
+                <span>
+                    Number of sneakers
+                </span>
+
+                <strong id="summaryQuantity">
+                    2
+                </strong>
+
+            </div>
+
+
+            <div class="total-line">
+
+                <span>
+                    Total Revenue
+                </span>
+
+                <strong id="revenue">
+                    $308
+                </strong>
+
+            </div>
+
+
+            <div class="success" id="message" role="status">
+
+                Ready to order
+
+            </div>
+
+        </section>
+
+
+        <!-- BOTTOM NAVIGATION -->
+        <nav class="bottom-nav" aria-label="App navigation">
+
+            <a href="#" class="nav-item active">
+
+                <span>⌂</span>
+
+                Home
+
+            </a>
+
+
+            <a href="#" class="nav-item">
+
+                <span>⌕</span>
+
+                Explore
+
+            </a>
+
+
+            <a href="#" class="nav-item">
+
+                <span>◇</span>
+
+                Sell
+
+            </a>
+
+
+            <a href="#" class="nav-item">
+
+                <span>▣</span>
+
+                Orders
+
+            </a>
+
+
+            <a href="#" class="nav-item">
+
+                <span>♙</span>
+
+                Profile
+
+            </a>
+
+        </nav>
+
+    </main>
+
+</body>
+
+</html>

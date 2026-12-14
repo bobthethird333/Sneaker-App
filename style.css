@@ -1,0 +1,815 @@
+
+/* ========================================
+   GLORY SNEAKERS
+   Complete Website Styles
+======================================== */
+
+
+/* GOOGLE FONTS */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Rubik+Dirt&display=swap');
+
+
+/* ========================================
+   RESET
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* ========================================
+   BODY
+======================================== */
+
+body {
+    font-family: 'Inter', sans-serif;
+
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            #172d58 0%,
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 90% 85%,
+            #301020 0%,
+            transparent 35%
+        ),
+        #080b12;
+
+    color: #ffffff;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+
+    padding: 40px 16px;
+}
+
+
+/* ========================================
+   MAIN APP
+======================================== */
+
+.app {
+    width: 100%;
+    max-width: 430px;
+
+    background: #15171d;
+
+    border: 2px solid #30343d;
+
+    border-radius: 34px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.5),
+        0 0 0 5px rgba(255, 255, 255, 0.025);
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+.header {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: 88px;
+
+    padding: 20px 22px;
+
+    background: #1c1f26;
+
+    border-bottom: 1px solid #2b2e35;
+}
+
+
+.brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    min-width: 0;
+}
+
+
+.crown {
+    font-size: 25px;
+
+    color: #f6bd32;
+
+    flex-shrink: 0;
+}
+
+
+/* GLORY SNEAKERS TITLE - RUBIK DIRT */
+
+.header h1 {
+    display: flex;
+
+    align-items: center;
+
+    margin: 0;
+
+    font-family: "Rubik Dirt", system-ui;
+
+    font-size: 24px;
+
+    font-weight: 400;
+
+    letter-spacing: -0.5px;
+
+    line-height: 1;
+
+    white-space: nowrap;
+}
+
+
+/* TITLE ARROW */
+
+.header h1 span {
+    display: inline-block;
+
+    color: #ff3838;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 22px;
+
+    font-weight: 400;
+
+    line-height: 1;
+
+    margin-left: 7px;
+
+    transform: translateY(-1px);
+}
+
+
+/* ========================================
+   CART ICON
+======================================== */
+
+.cart-icon {
+    position: relative;
+
+    flex-shrink: 0;
+
+    font-size: 22px;
+
+    cursor: pointer;
+}
+
+
+#cartCount {
+    position: absolute;
+
+    top: -9px;
+    right: -10px;
+
+    width: 20px;
+    height: 20px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #ff3535;
+
+    color: white;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    border-radius: 50%;
+}
+
+
+/* ========================================
+   PRODUCT SECTION
+======================================== */
+
+.product {
+    padding: 24px 22px 26px;
+}
+
+
+.eyebrow {
+    font-size: 11px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    color: #ff4444;
+
+    margin-bottom: 18px;
+}
+
+
+/* ========================================
+   SHOE STAGE
+======================================== */
+
+.shoe-stage {
+    position: relative;
+
+    width: 100%;
+
+    height: 245px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #292b32 0%,
+            #181a20 55%,
+            #15171d 100%
+        );
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    margin-bottom: 25px;
+}
+
+
+/* BACKGROUND GLOW */
+
+.glow {
+    position: absolute;
+
+    width: 240px;
+    height: 180px;
+
+    background: rgba(180, 165, 120, 0.18);
+
+    border-radius: 50%;
+
+    filter: blur(65px);
+
+    z-index: 0;
+}
+
+
+/* CUSTOM WALK BY FAITH SHOE */
+
+.custom-shoe {
+    position: relative;
+
+    z-index: 2;
+
+    display: block;
+
+    width: 100%;
+
+    max-width: 340px;
+
+    height: 210px;
+
+    object-fit: contain;
+
+    object-position: center;
+
+    background: transparent;
+
+    transition:
+        transform 0.35s ease,
+        filter 0.35s ease;
+}
+
+
+/* SHOE HOVER */
+
+.custom-shoe:hover {
+    transform: scale(1.05);
+
+    filter: drop-shadow(
+        0 12px 20px rgba(0, 0, 0, 0.3)
+    );
+}
+
+
+/* ========================================
+   LIMITED EDITION
+======================================== */
+
+.limited {
+    position: absolute;
+
+    bottom: 15px;
+    left: 15px;
+
+    z-index: 3;
+
+    padding: 6px 9px;
+
+    border: 1px solid #ff4848;
+
+    border-radius: 6px;
+
+    background: rgba(15, 17, 22, 0.9);
+
+    color: #ff6565;
+
+    font-size: 9px;
+
+    font-weight: 900;
+
+    letter-spacing: 1px;
+}
+
+
+/* ========================================
+   PRODUCT INFO
+======================================== */
+
+.product-info {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+
+.category {
+    color: #ff4949;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: 1.7px;
+
+    margin-bottom: 9px;
+}
+
+
+.product-info h2 {
+    font-size: 22px;
+
+    font-weight: 900;
+
+    letter-spacing: -0.8px;
+
+    margin-bottom: 6px;
+}
+
+
+.subtitle {
+    color: #9297a3;
+
+    font-size: 12px;
+
+    font-weight: 500;
+}
+
+
+/* ========================================
+   PRICE
+======================================== */
+
+.price {
+    font-size: 28px;
+
+    font-weight: 900;
+
+    letter-spacing: -1px;
+
+    white-space: nowrap;
+}
+
+
+/* ========================================
+   QUANTITY
+======================================== */
+
+.quantity-row {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 24px;
+}
+
+
+.quantity-row label {
+    font-size: 15px;
+
+    font-weight: 800;
+}
+
+
+/* QUANTITY BUTTONS */
+
+.quantity-controls {
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+}
+
+
+.quantity-controls button {
+    width: 48px;
+    height: 48px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background: #2b2e36;
+
+    color: white;
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.quantity-controls button:hover {
+    background: #414550;
+
+    transform: translateY(-2px);
+}
+
+
+.quantity-controls button:active {
+    transform: scale(0.95);
+}
+
+
+#quantity {
+    min-width: 20px;
+
+    text-align: center;
+
+    font-size: 20px;
+
+    font-weight: 900;
+}
+
+
+/* ========================================
+   ADD TO CART BUTTON
+======================================== */
+
+.add-button {
+    width: 100%;
+
+    height: 68px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    border: none;
+
+    border-radius: 16px;
+
+    background: linear-gradient(
+        135deg,
+        #dfdfab,
+        #f2f2ca
+    );
+
+    color: white;
+
+    font-family: inherit;
+
+    font-size: 16px;
+
+    font-weight: 900;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 25px rgba(255, 40, 40, 0.12);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+.add-button:hover {
+    background: linear-gradient(
+        135deg,
+        #ff4949,
+        #ff2020
+    );
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 14px 30px rgba(255, 40, 40, 0.2);
+}
+
+
+.add-button:active {
+    transform: scale(0.98);
+}
+
+
+/* ========================================
+   ORDER SUMMARY
+======================================== */
+
+.summary {
+    margin: 0 22px 22px;
+
+    padding: 20px;
+
+    background: #20232b;
+
+    border: 1px solid #292c34;
+
+    border-radius: 22px;
+}
+
+
+.summary h3 {
+    font-size: 21px;
+
+    font-weight: 900;
+
+    letter-spacing: -0.7px;
+
+    margin-bottom: 20px;
+}
+
+
+/* SUMMARY ROWS */
+
+.summary-line {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 16px;
+
+    color: #b4b8c2;
+
+    font-size: 13px;
+
+    font-weight: 500;
+}
+
+
+.summary-line strong {
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 800;
+}
+
+
+/* TOTAL REVENUE */
+
+.total-line {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding-top: 18px;
+
+    border-top: 1px solid #3a3d46;
+
+    font-size: 14px;
+
+    font-weight: 800;
+}
+
+
+.total-line strong {
+    color: #22d68a;
+
+    font-size: 27px;
+
+    font-weight: 900;
+
+    letter-spacing: -1px;
+}
+
+
+/* ========================================
+   STATUS MESSAGE
+======================================== */
+
+.success {
+    margin-top: 18px;
+
+    padding: 12px;
+
+    border-radius: 12px;
+
+    background: rgba(34, 214, 138, 0.08);
+
+    color: #22d68a;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    text-align: center;
+}
+
+
+/* ========================================
+   BOTTOM NAVIGATION
+======================================== */
+
+.bottom-nav {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-around;
+
+    padding: 17px 8px;
+
+    background: #1c1f26;
+
+    border-top: 1px solid #2b2e35;
+}
+
+
+.nav-item {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 6px;
+
+    color: #8c919c;
+
+    text-decoration: none;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    transition: color 0.2s ease;
+}
+
+
+.nav-item span {
+    font-size: 21px;
+
+    line-height: 1;
+}
+
+
+.nav-item:hover {
+    color: white;
+}
+
+
+/* ACTIVE NAVIGATION */
+
+.nav-item.active {
+    color: #ff4545;
+}
+
+
+.nav-item.active span {
+    color: #ff4545;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 12px 8px;
+    }
+
+    .app {
+        border-radius: 26px;
+    }
+
+    .header {
+        padding: 20px 16px;
+    }
+
+    .header h1 {
+        font-size: 21px;
+    }
+
+    .product {
+        padding: 20px 16px;
+    }
+
+    .shoe-stage {
+        height: 220px;
+    }
+
+    .custom-shoe {
+        max-width: 300px;
+        height: 190px;
+    }
+
+    .product-info h2 {
+        font-size: 19px;
+    }
+
+    .price {
+        font-size: 24px;
+    }
+
+    .quantity-controls {
+        gap: 12px;
+    }
+
+    .quantity-controls button {
+        width: 42px;
+        height: 42px;
+    }
+
+    .summary {
+        margin: 0 16px 16px;
+        padding: 17px;
+    }
+
+}
+
+
+/* ========================================
+   SMALL SCREENS
+======================================== */
+
+@media (max-width: 350px) {
+
+    .header h1 {
+        font-size: 18px;
+    }
+
+    .crown {
+        font-size: 20px;
+    }
+
+    .product-info h2 {
+        font-size: 17px;
+    }
+
+    .price {
+        font-size: 21px;
+    }
+
+    .bottom-nav {
+        padding: 15px 4px;
+    }
+
+    .nav-item {
+        font-size: 9px;
+    }
+
+}
